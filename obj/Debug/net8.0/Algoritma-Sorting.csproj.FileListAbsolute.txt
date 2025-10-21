@@ -1,0 +1,14 @@
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.AssemblyInfoInputs.cache
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.AssemblyInfo.cs
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\Algoritma-Sorting\bin\Debug\net8.0\Algoritma-Sorting.exe
+C:\Users\asus\source\repos\Algoritma-Sorting\bin\Debug\net8.0\Algoritma-Sorting.deps.json
+C:\Users\asus\source\repos\Algoritma-Sorting\bin\Debug\net8.0\Algoritma-Sorting.runtimeconfig.json
+C:\Users\asus\source\repos\Algoritma-Sorting\bin\Debug\net8.0\Algoritma-Sorting.dll
+C:\Users\asus\source\repos\Algoritma-Sorting\bin\Debug\net8.0\Algoritma-Sorting.pdb
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.dll
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\refint\Algoritma-Sorting.dll
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.pdb
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\Algoritma-Sorting.genruntimeconfig.cache
+C:\Users\asus\source\repos\Algoritma-Sorting\obj\Debug\net8.0\ref\Algoritma-Sorting.dll
